@@ -1,0 +1,392 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0f8ff;
+  box-sizing: border-box;
+  height: 100vh;
+  margin: 0;
+}
+/* nav styling */
+nav ul{
+  display: flex;
+  list-style: none;
+  gap: 10em;
+  justify-content: right;
+  text-align: end;
+  align-items: end;
+}
+.nav-section{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav{
+  display: flex;
+  gap: 10.5em;
+  margin-top: 1em;
+    width: 90%;
+  margin: 1em auto;
+  text-align: end;
+
+}
+nav img{
+  width: 1em auto;
+  height: 1em auto;
+}
+.nav-section img{
+  padding-top: 1em;
+  padding-left: 1em;
+}
+.weather{
+  color: orange;
+}
+h1{
+  font-size: 2.5em;
+  padding: 1px 2em 6px;
+  font-weight: 1em;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.intro{
+  background-image: url(images/WINTER_c5e56d4f-1533-4a74-882c-ca50b4c739f0_1800x1000_crop_center\ copy.webp);
+  height: 30em;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 1em auto;
+}
+.intro h1{
+  text-align: center;
+}
+/* 2nd section styling */
+.about{
+  display: flex;
+
+}
+.about p{
+  font-size: 1.5em;
+  padding-bottom: 1em;
+  flex: 1;
+}
+.about img{
+  flex: 1;
+}
+.section2{
+  padding-bottom: 20px;
+}
+
+.container {
+  text-align: center;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+input {
+  padding: 10px;
+  width: 60%;
+  margin-top: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background-color: #0077ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005ccc;
+}
+
+#weatherResult {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+
+.hidden {
+  display: none;
+}
+.clothes{
+  display: flex;
+  gap: 1em;
+  flex: 1;
+  padding: 0 12px 6px 4px;
+}
+.clothes-heads{
+   display: flex;
+    justify-content: center;
+    gap: 3em;
+    font-weight: bold;
+    font-size:1.5em;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+.active{
+  border-bottom: 3px solid blue;
+  color: blue;
+}
+.clothes h4 :hover{
+  color: orange;
+  border-bottom: 1em;
+}
+/* sign up styles */
+.form-container{
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px;
+  width: 300px;
+  display: block;
+}
+.form-container h2{
+  text-align: center;
+  margin-bottom: 20px;
+}
+.form-container input{
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.form-container button{
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+.form-container button :hover{
+  background: #0056b3;
+}
+/* log in styles */
+.tabs{
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+.tabs button{
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  background: #eee;
+  font-size: 16px;
+  border-radius: 6px;
+  margin: 0 5px;
+}
+.tabs button.active{
+  background: #007bff;
+  color: white;
+}
+.error{
+  color: red;
+  font-size: 14px;
+  margin-top: -5px;
+  margin-bottom: 10px;
+}
+.hidden{
+  display: none;
+  
+}
+
+/* third section styles */
+footer{
+  background-color: black;
+  color: #f0f8ff;
+}
+.logo{
+  margin-top: 1em;
+}
+
+.footer-section{
+  display: flex;
+  gap: 15em;
+  padding-left: 2em;
+  width: 90%;
+  margin: 1em auto;
+
+}
+.socials{
+  color: #f0f8ff;
+  display: block;
+}
+.comments{
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+#comments{
+  margin-top: 0.7em;
+}
+textarea{
+  width: 20em;
+  height: 8em;
+  margin-bottom: 1em;
+}
+
+/* Responsive stylings */
+@media(max-width:810px){
+h1{
+  font-size: 1.7em;
+}
+.footer-section{
+  gap: 10em;
+  font-size: 20px;
+}
+
+}
+@media(max-width:412px){
+  nav ul{
+    gap: .1em;
+  }
+  .intro{
+    height: 15em;
+    margin: 0;
+  }
+  .container{
+    padding: 20px;
+  }
+  input{
+    width: 40%;
+  }
+  .container h2{
+    font-size: 1em;
+  }
+  .clothes-heads{
+    font-size: 1em;
+  }
+  .clothes-items{
+    font-size: 1em;
+  }
+  .footer-section{
+    gap: 1em;
+    font-size: 1em;
+    width: 90%;
+  }
+  textarea{
+    width: 5em;
+    height: 5em;
+  }
+
+}
+@media(max-width:360px){
+    .footer-section{
+      gap: 1em;
+      font-size: 1em;
+    }
+    .clothes-heads{
+      font-size: 1em;
+    }
+    .clothes-items{
+      font-size: 1em;
+    }
+    .intro{
+      height: 10em;
+      margin: 0;
+    }
+    h1{
+      font-size: 1em;
+    }
+}
+@media(max-width:414px){
+       nav ul{
+        gap: 1em;
+       }
+       .intro{
+        height: 12em;
+        margin: 0;
+       }
+       h1{
+        font-size: 1em;
+       }
+       .container h2{
+        font-size: 1em;
+       }
+       .container{
+        padding: 20px;
+       }
+       input{
+        width: 40%;
+       }
+       .clothes-heads{
+        font-size: 1em;
+       }
+       .footer-section{
+        gap: 1em;
+        font-size: 1em;
+       }
+       textarea{
+        width: 5em;
+        height: 5em;
+       }
+}
+@media(max-width:810px){
+     nav ul{
+      gap: 5em;
+      font-size: 1em;
+     }
+     .footer-section{
+      gap: 1em;
+     }
+}
+@media(max-width:375px){
+  nav ul{
+    gap: .1em;
+    font-size: 1em;
+  }
+  .clothes-heads{
+    font-size: 1em;
+  }
+}
+@media(max-width:414px){
+  nav ul{
+    gap: 1em;
+  }
+}
+@media(max-width:390px){
+  nav ul{
+    gap: .1em;
+  }
+}
+@media(max-width:428px){
+  nav ul{
+    gap: 1em;
+  }
+  h1{
+    font-size: 1em;
+  }
+  .intro{
+    height: 10em;
+    margin: 0;
+  }
+  .container h2{
+    font-size: 1em;
+  }
+  .container{
+    padding: 20px;
+  }
+  input{
+    width: 40%;
+  }
+  .clothes-heads{
+    font-size: 1em;
+  }
+  .footer-section{
+    gap: 1em;
+    font-size: 1em;
+  }
+  textarea{
+    width: 5em;
+    height: 5em;
+  }
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WEATHERFIT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- First section -->
+  <section class="nav-section">
+    
+      <img src="images/weather-cloud-sun-logo-design-260nw-1714300324.webp" width="80px">
+      <nav>
+        <ul>
+          
+            <li ></li><a href="#">Home</a></li>
+            <li><a href="/Aboutus.html">AboutUs</a></li>
+            <li><a href="/Contact.html">Contact</a></li>
+            <li><a href="/SignUp.html">SignUp</a></li>
+            </ul>
+      </nav>
+</section>
+    <div class="intro">
+    <h1>WELCOME TO <span class="weather">WEATHERFIT</span> 
+    </h1>
+    </div>
+  
+  <br><br><br>
+  <!-- second section -->
+  <section>
+  <div class="container">
+    <h2>Enter Your City Name check weather and pick your wear!!</h2>
+    <input type="text" id="cityInput" placeholder="Enter city..." />
+    <button onclick="getWeather()">Check Weather</button>
+    <div id="weatherResult" class="hidden">
+      <p id="temperature"></p>
+      <p id="condition"></p>
+      <!-- <p id="outfit"></p> -->
+    </div>
+  </div>
+  </section>
+  <!-- third section -->
+  <section>
+     <div class="clothes-heads">
+        <div class="select">HOT DAYS</div>
+         <div class="select">WARM DAYS</div>
+          <div class="select">CHILL DAYS</div>
+           <div class="select">COLD DAYS</div>
+           </div>
+           <hr class="divider">
+           <div class="clothes">
+      <div class="clothes-items hotday">
+        <div>
+        <img src="images/hot season.webp" width="80px">
+        </div>
+        <h4>HOT DAYS(very sunny/30 degrees)</h4>
+        <ul>
+          <li>Light cotton T-shirt or Tank tops</li>
+          <li>Linen shirts or blouses</li>
+          <li>Shorts(denim,cotton,linen)</li>
+          <li>Light skirts or sundresses</li>
+          <li>Sunglasses & hats(caps,bucket hats,wide-brim hats)</li>
+          <li>Sandals or open-toe shoes</li>
+        </ul>
+      </div>
+      <div  class="clothes-items warmday">
+        <img src="images/warm season.webp" width="80px">
+        <h4>WARM DAYS(mildly hot/23-29 degrees)</h4>
+        <ul>
+          <li>Shorts-sleeve shirts or polos</li>
+          <li>Light long-sleeve shirts(rolled sleeves)</li>
+          <li>Jeans,chinos, or light trousers</li>
+          <li>Casual dresses or skirts</li>
+          <li>Sneakers or loafers</li>
+          <li>Light cardigan or denim jacket(optional for evenings)</li>
+        </ul>
+      </div>
+      <div class="clothes-items chillday">
+        <img src="images/chill season.webp" width="80px">
+        <h4>CHILL DAYS(cool/15-22 degrees)</h4>
+        <ul>
+          <li>long-sleeve shirts or lightweight sweaters</li>
+           <li>Hoodies or light jackets</li>
+            <li>Jeans, joggers, or corduroy pants</li>
+             <li>Midi skirts or thick leggings</li>
+              <li>Snickers or ankle boots</li>
+               <li>Light scarf(optional)</li>
+        </ul>
+      </div>
+      <div class="clothes-items coldday">
+        <img src="images/cold season.webp" width="80px">
+        <h4>COLD DAYS(cold/below 15 degrees)</h4>
+        <ul>
+          <li>Thick sweater, turtlenecks</li>
+          <li>Heavy jackets, parkas, or coats</li>
+          <li>THermal tops or inner layers</li>
+          <li>Wool trousers , jeans or fleece-lined leggings</li>
+          <li>Beanies, glovesand scarves</li>
+          <li>Boots(ankle or knee-high)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+   <!-- Fourth section -->
+  <section>
+  <footer>
+    <div class="footer-section">
+      <div class="logo">
+      <div>
+        <img src="images/weather-cloud-sun-logo-design-260nw-1714300324.webp" width="50px">
+      </div>
+      <div class="socials">
+    <img src="images/instagram.png" width="50px">
+    <img src="images/linkedin.png" width="50px">
+    <img src="images/twitter.png" width="50px">
+    </div>
+    </div>
+     <div>
+    <p>Contact Us</p>
+    <h3>+254117462624</h3>
+    <h3>+254725856211</h3>
+    </div>
+    <div class="comments">
+      <label for="comment" id="comments">Leave us your comment</label>
+    <textarea placeholder="Your comment"></textarea>
+      <!-- <input type="text" id="comments input" placeholder="comment below" rows="6" column="10"> -->
+    </div>
+    </div>
+  </footer>
+  </section>
+
+  <script src="javascript/script.js"></script>
+</body>
+</html>
